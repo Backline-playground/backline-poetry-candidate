@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "bkln-candidate"
+version = "0.1.0"
+description = "Sample project using backline-simple-logger with Poetry"
+authors = ["Backline <dev@backline.ai>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+backline-simple-logger = "*"
+urllib3 = "1.26.5"
+
+[tool.poetry.group.dev.dependencies]
+pip-audit = "^2.10.0"
+
+[[tool.poetry.source]]
+name = "jfrog"
+url = "https://backlineai.jfrog.io/artifactory/api/pypi/backline-playground-pypi-virtual/simple"
+priority = "supplemental"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
